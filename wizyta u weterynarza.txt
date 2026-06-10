@@ -1,0 +1,87 @@
+https://github.com/Technikum-TEB-Edukacja-we-Wroclawiu/INF.04-rozwiazania/blob/main/_arkusze/2024-01/inf_04_2024_01_01_SD.pdf
+
+weterynarz wizyta
+
+
+using System.Threading.Tasks;
+
+namespace MauiApp5
+{
+    public partial class MainPage : ContentPage
+    {
+        List<string> ListaZwierzat = new List<string> { "Pies", "Kot", "Świnka Morska" };
+        int minValue = 0;
+        public MainPage()
+        {
+            InitializeComponent();
+            Lista.ItemsSource = ListaZwierzat;
+        }
+
+
+
+
+
+        private void NowyButton_Clicked(object sender, EventArgs e)
+        {
+            TimeSpan time = TimerPicker.Time;
+            DisplayAlert("Zapisana Wizyta", $"{EntryImieInazwisko.Text}, {Lista.SelectedItem}, {lblWiekZwierzecia.Text}, {entryCelWizyyty.Text} {time}", "OK");
+        }
+
+        private void NowySlider_ValueChanged(object sender, ValueChangedEventArgs e)
+        {
+            minValue = Convert.ToInt32(NowySlider.Value);
+            lblWiekZwierzecia.Text = minValue.ToString();
+
+            if (Lista.SelectedItem?.ToString() == ListaZwierzat[0])
+            {
+                NowySlider.Maximum = 18;
+            }
+            if (Lista.SelectedItem?.ToString() == ListaZwierzat[1])
+            {
+                NowySlider.Maximum = 20;
+            }
+            if (Lista.SelectedItem?.ToString() == ListaZwierzat[2])
+            {
+                NowySlider.Maximum = 9;
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp5.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Background="#9DF39D">
+
+            <Label Text="Wizyta u weterynarza" FontSize="Large" Background="#144B03"></Label>
+            
+                <Entry Placeholder="Imie i nazwisko wlasciciela..." x:Name="EntryImieInazwisko"></Entry>
+                <Label Text="Gatunek" x:Name="LblGatunek"></Label>
+                <ListView x:Name="Lista"></ListView>
+                <Label Text="Ile ma lat?"></Label>
+                <Label Text="0" x:Name="lblWiekZwierzecia"></Label>
+            <Slider Minimum="0" Maximum="20" x:Name="NowySlider" ValueChanged="NowySlider_ValueChanged"></Slider>
+            <Entry Placeholder="Cel wizyty" x:Name="entryCelWizyyty"></Entry>
+                <TimePicker Format="HH:mm" Time="16:00" x:Name="TimerPicker"></TimePicker>
+            <Button Text="OK" x:Name="NowyButton" Clicked="NowyButton_Clicked"></Button>
+            
+               
+          
+            
+            
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

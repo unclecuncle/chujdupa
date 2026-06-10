@@ -1,0 +1,42 @@
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.exe
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.deps.json
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.runtimeconfig.json
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.dll
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.pdb
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.AssemblyInfoInputs.cache
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.AssemblyInfo.cs
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.csproj.CoreCompileInputs.cache
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.dll
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\refint\egzaminnapon.dll
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.pdb
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.genruntimeconfig.cache
+C:\Users\olivi\Desktop\我喜歡程式設計q\egzaminnapon\egzaminnapon\obj\Debug\net8.0\ref\egzaminnapon.dll
+E:\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.exe
+E:\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.deps.json
+E:\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.runtimeconfig.json
+E:\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.dll
+E:\egzaminnapon\egzaminnapon\bin\Debug\net8.0\egzaminnapon.pdb
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.GeneratedMSBuildEditorConfig.editorconfig
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.AssemblyInfoInputs.cache
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.AssemblyInfo.cs
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.csproj.CoreCompileInputs.cache
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.dll
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\refint\egzaminnapon.dll
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.pdb
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\egzaminnapon.genruntimeconfig.cache
+E:\egzaminnapon\egzaminnapon\obj\Debug\net8.0\ref\egzaminnapon.dll
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\bin\Debug\net8.0\egzaminnapon.exe
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\bin\Debug\net8.0\egzaminnapon.deps.json
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\bin\Debug\net8.0\egzaminnapon.runtimeconfig.json
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\bin\Debug\net8.0\egzaminnapon.dll
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\bin\Debug\net8.0\egzaminnapon.pdb
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\egzaminnapon.GeneratedMSBuildEditorConfig.editorconfig
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\egzaminnapon.AssemblyInfoInputs.cache
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\egzaminnapon.AssemblyInfo.cs
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\egzaminnapon.csproj.CoreCompileInputs.cache
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\egzaminnapon.dll
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\refint\egzaminnapon.dll
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\egzaminnapon.pdb
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\egzaminnapon.genruntimeconfig.cache
+G:\Nowy folder\egzaminy\Sortowanie przez wybor i babelkowe\egzaminnapon\obj\Debug\net8.0\ref\egzaminnapon.dll

@@ -1,0 +1,42 @@
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\olivi\Desktop\test sprawnosci tip top\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
+E:\pyt\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+E:\pyt\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+E:\pyt\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+E:\pyt\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+E:\pyt\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+E:\pyt\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
+G:\rzucanie kostkami\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+G:\rzucanie kostkami\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+G:\rzucanie kostkami\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+G:\rzucanie kostkami\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+G:\rzucanie kostkami\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+G:\rzucanie kostkami\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll

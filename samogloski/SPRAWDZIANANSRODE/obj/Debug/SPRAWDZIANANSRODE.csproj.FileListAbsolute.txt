@@ -1,0 +1,14 @@
+C:\Users\olivi\Desktop\我喜歡程式設計q\SPRAWDZIANANSRODE\SPRAWDZIANANSRODE\bin\Debug\SPRAWDZIANANSRODE.exe.config
+C:\Users\olivi\Desktop\我喜歡程式設計q\SPRAWDZIANANSRODE\SPRAWDZIANANSRODE\bin\Debug\SPRAWDZIANANSRODE.exe
+C:\Users\olivi\Desktop\我喜歡程式設計q\SPRAWDZIANANSRODE\SPRAWDZIANANSRODE\bin\Debug\SPRAWDZIANANSRODE.pdb
+C:\Users\olivi\Desktop\我喜歡程式設計q\SPRAWDZIANANSRODE\SPRAWDZIANANSRODE\obj\Debug\SPRAWDZIANANSRODE.csproj.AssemblyReference.cache
+C:\Users\olivi\Desktop\我喜歡程式設計q\SPRAWDZIANANSRODE\SPRAWDZIANANSRODE\obj\Debug\SPRAWDZIANANSRODE.csproj.CoreCompileInputs.cache
+C:\Users\olivi\Desktop\我喜歡程式設計q\SPRAWDZIANANSRODE\SPRAWDZIANANSRODE\obj\Debug\SPRAWDZIANANSRODE.exe
+C:\Users\olivi\Desktop\我喜歡程式設計q\SPRAWDZIANANSRODE\SPRAWDZIANANSRODE\obj\Debug\SPRAWDZIANANSRODE.pdb
+C:\Users\olivi\Desktop\我喜歡程式設計q\srprawdzin\SPRAWDZIANANSRODE\bin\Debug\SPRAWDZIANANSRODE.exe.config
+C:\Users\olivi\Desktop\我喜歡程式設計q\srprawdzin\SPRAWDZIANANSRODE\bin\Debug\SPRAWDZIANANSRODE.exe
+C:\Users\olivi\Desktop\我喜歡程式設計q\srprawdzin\SPRAWDZIANANSRODE\bin\Debug\SPRAWDZIANANSRODE.pdb
+C:\Users\olivi\Desktop\我喜歡程式設計q\srprawdzin\SPRAWDZIANANSRODE\obj\Debug\SPRAWDZIANANSRODE.csproj.AssemblyReference.cache
+C:\Users\olivi\Desktop\我喜歡程式設計q\srprawdzin\SPRAWDZIANANSRODE\obj\Debug\SPRAWDZIANANSRODE.csproj.CoreCompileInputs.cache
+C:\Users\olivi\Desktop\我喜歡程式設計q\srprawdzin\SPRAWDZIANANSRODE\obj\Debug\SPRAWDZIANANSRODE.exe
+C:\Users\olivi\Desktop\我喜歡程式設計q\srprawdzin\SPRAWDZIANANSRODE\obj\Debug\SPRAWDZIANANSRODE.pdb

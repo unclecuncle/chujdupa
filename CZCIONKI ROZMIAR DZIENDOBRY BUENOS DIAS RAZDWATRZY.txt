@@ -1,0 +1,65 @@
+https://github.com/Technikum-TEB-Edukacja-we-Wroclawiu/INF.04-rozwiazania/blob/main/_arkusze/2023-06/inf_04_2023_06_02_SG_kolor.pdf
+
+WLASCIWOSCI CZCIONKI / ROZMIAR / ZIELONY KOLOR
+
+
+
+
+
+
+
+
+  public partial class MainPage : ContentPage
+  {
+      int aktualnyRozmiar = 0;
+      int aktualnyIndex = 0;
+      public MainPage()
+      {
+          InitializeComponent();
+      }
+      private void slider_ValueChanged(object sender, ValueChangedEventArgs e)
+      {
+          aktualnyRozmiar = Convert.ToInt32(sliderName.Value);
+          lblRozmiar.Text = $"Rozmiar: {aktualnyRozmiar}";
+          lblCytat.FontSize = aktualnyRozmiar;
+      }
+      private void Button_Clicked(object sender, EventArgs e)
+      {
+          string[] tablica = ["Dzien Dobry", "Good Morning", "Buenos Dias"];
+
+          lblCytat.Text = tablica[aktualnyIndex];
+
+          aktualnyIndex++;
+
+          if(aktualnyIndex >= 3)
+          {
+              aktualnyIndex = 0;
+          }
+      }
+  }
+
+
+===========================================================
+===========================================================
+===========================================================
+===========================================================
+GUIII
+==========================================================
+==========================================================
+===========================================================
+===========================================================
+  <VerticalStackLayout 
+      Padding="20"
+      HorizontalOptions="Fill"
+      Spacing="19"
+  >
+
+      <Label Text="Wlasciwosci czcionki" BackgroundColor="#558B2F" FontSize="Large" 
+             TextColor="White"  FontAttributes="Bold"></Label>
+      <Label Text="Rozmiar: " FontSize="Medium" x:Name="lblRozmiar" ></Label>
+      <Slider Minimum="0" Maximum="40" x:Name="sliderName" ValueChanged="slider_ValueChanged"></Slider>
+      <Label Text="" x:Name="lblCytat" ></Label>
+      <Button Text=">>" HorizontalOptions="Center" FontAttributes="Bold"
+              BackgroundColor="#558B2F" WidthRequest="80" Clicked="Button_Clicked"></Button>
+
+  </VerticalStackLayout>

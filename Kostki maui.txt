@@ -1,0 +1,113 @@
+https://github.com/Technikum-TEB-Edukacja-we-Wroclawiu/INF.04-rozwiazania/blob/main/_arkusze/2024-06/inf_04_2024_06_01_SG.pdf
+
+KOSTKI MAUI
+
+
+
+using System.Security.Cryptography.X509Certificates;
+using System.Threading.Tasks;
+
+namespace MauiApp5
+{
+    public partial class MainPage : ContentPage
+    {
+        int sumacalosc;
+        public MainPage()
+        {
+            InitializeComponent();
+            
+        }
+
+        private void BtnRzut_Clicked(object sender, EventArgs e)
+        {
+            lblWynik.Text = null;
+            Random rng = new Random();
+            int[] tablica = new int[5];
+            for (int i = 0; i < tablica.Length; i++)
+            {
+                tablica[i] = rng.Next(1, 6);
+            }
+
+            img1.Source = $"kosc{tablica[0]}.png";
+            img2.Source = $"kosc{tablica[1]}.png";
+            img3.Source = $"kosc{tablica[2]}.png";
+            img4.Source = $"kosc{tablica[3]}.png";
+            img5.Source = $"kosc{tablica[4]}.png";
+
+            int suma = 0;
+            for (int i = 1; i < 7; i++)
+            {
+                int licznik = 0;
+
+
+                foreach (int c in tablica)
+                {
+                    if (c == i)
+                    {
+                        licznik++;
+                    }
+                }
+
+                if(licznik > 1)
+                {
+                    suma += licznik * i;
+                }
+            }
+            sumacalosc += suma;
+            lblWynik.Text = suma.ToString();
+            lblWynikGry.Text = sumacalosc.ToString();
+            
+        }
+        private void btnResetWyniku_Clicked(object sender, EventArgs e)
+        {
+            sumacalosc = 0;
+            lblWynikGry.Text = "0";
+
+        }
+    }
+}
+
+
+
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp5.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout BackgroundColor="Beige">
+            <Label Text="GRA W KOSCI: AUTOR: 00000000" Background="DarkRed"></Label>
+            
+            <VerticalStackLayout HorizontalOptions="Center">
+                <Button Text="RZUC KOŚCMI" x:Name="BtnRzut" Clicked="BtnRzut_Clicked" Background="Chocolate"></Button>
+            </VerticalStackLayout>
+
+            <HorizontalStackLayout>
+                <Image Source="question.png" x:Name="img1"></Image>
+                <Image Source="question.png" x:Name="img2"></Image>
+                <Image Source="question.png" x:Name="img3"></Image>
+                <Image Source="question.png" x:Name="img4"></Image>
+                <Image Source="question.png" x:Name="img5"></Image>
+            </HorizontalStackLayout>
+
+            <VerticalStackLayout Padding="20">
+                <Label Text="wynik tego losowania: " x:Name="lblWynik" TextColor="Red" ></Label>
+                <Label Text="Wynik gry: " x:Name="lblWynikGry" TextColor="Red"></Label>
+
+            </VerticalStackLayout>
+
+            
+            <VerticalStackLayout HorizontalOptions="Center">
+                <Button Text="RESETUJ WYNIK" x:Name="btnResetWyniku" Background="Chocolate" Clicked="btnResetWyniku_Clicked"></Button>
+            </VerticalStackLayout>
+            
+            
+            
+            
+            
+            
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

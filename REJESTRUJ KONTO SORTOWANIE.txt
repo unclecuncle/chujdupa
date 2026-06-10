@@ -1,0 +1,72 @@
+https://github.com/Technikum-TEB-Edukacja-we-Wroclawiu/INF.04-rozwiazania/blob/main/_arkusze/2021-06/inf_04_2021_06_01_SG_kolor.pdf
+
+
+    <VerticalStackLayout>
+
+        <Label Text="Rejestruj konto" BackgroundColor="Teal" TextColor="White"
+               FontSize="35" />
+        <Label Text="Podaj e-mail:" TextColor="Gray"/>
+        <Entry Placeholder="email" x:Name="entEmail"/>
+
+        <Label Text="Podaj haslo:" TextColor="Gray" />
+        <Entry IsPassword="True" x:Name="EntPassword"/>
+        <Label Text="Powtórz haslo:" TextColor="Gray"/>
+        <Entry IsPassword="True" x:Name="EntConfirmPassword"/>
+        
+        <Button Text="ZATWIERDZ" HorizontalOptions="Center" x:Name="btnZatwierdz" 
+                BackgroundColor="Gray" Clicked="btnZatwierdz_Clicked"/>
+        
+        <Label x:Name="lblKomunikat" HorizontalOptions="Center" TextColor="Black" 
+               />
+
+    </VerticalStackLayout>
+
+=-=--==---=-==-=-=--=-=-=-=-=-=-=-=
+=-=--==---=-==-=-=--=-=-=-=-=-=-=-=
+=-=--==---=-==-=-=--=-=-=-=-=-=-=-=
+=-=--==---=-==-=-=--=-=-=-=-=-=-=-=
+=-=--==---=-==-=-=--=-=-=-=-=-=-=-=
+=-=--==---=-==-=-=--=-=-=-=-=-=-=-=
+
+  private void btnZatwierdz_Clicked(object sender, EventArgs e)
+  {
+    string Email = entEmail.Text;
+    string Haslo = EntPassword.Text;
+    string PowtorzHaslo = EntConfirmPassword.Text;
+
+      if (!Email.Contains("@"))
+      {
+          lblKomunikat.Text = "Nieprawidlowy adres e-mail";
+          return;
+      }
+
+      if (Haslo != PowtorzHaslo)
+      {
+          lblKomunikat.Text = "Hasla sie różnia";
+            return;
+      }
+
+      else
+      {
+          lblKomunikat.Text = $"Witaj {Email}";
+      }
+  }
+
+
+
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+KONSLOWKA 
+
+
+
+

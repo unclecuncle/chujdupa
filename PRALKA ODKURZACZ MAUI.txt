@@ -1,0 +1,121 @@
+https://github.com/Technikum-TEB-Edukacja-we-Wroclawiu/INF.04-rozwiazania/blob/main/_arkusze/2025-01/inf_04_2025_01_02_SG_kolor.pdf
+
+
+KOD
+KOD
+KOD
+KOD
+KOD
+
+   public partial class MainPage : ContentPage
+    {
+        bool stan = false;
+        public MainPage()
+        {
+            InitializeComponent();
+        }
+
+        private void btnZatwierdz_Clicked(object sender, EventArgs e)
+        {
+            int.TryParse(EntLiczby.Text, out int Liczba);
+
+            if (string.IsNullOrEmpty(EntLiczby.Text))
+            {
+                lblNumerPrania.Text = "podaj  numer";
+                return;
+            }
+
+            if (Liczba < 13 )
+            {
+                lblNumerPrania.Text = $"Numer prania: {Liczba}";
+                return;
+            }
+
+            else
+            {
+                lblNumerPrania.Text = "podaj poprawny numer";
+
+            }
+        }
+
+        private void btnWlacz_Clicked(object sender, EventArgs e)
+        {
+            stan = !stan;
+
+            btnWlacz.Text = stan == true ? "włącz" : "wyłącz";
+            lblWlaczenie.Text = stan == true ? "Odkurzacz włączony" : "Odkurzacz wyłączony";
+
+            //if (stan)
+            //{
+            //    btnWlacz.Text = "włącz";
+            //    lblWlaczenie.Text = "Odkurzacz wyłączony";
+            //}
+            //else
+            //{
+            //    btnWlacz.Text = "wyłącz";
+            //    lblWlaczenie.Text = "Odkurzacz włączony";
+            //}
+        }
+
+
+
+
+
+WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD 
+WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD 
+WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD 
+WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD 
+WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD WYGLAD 
+
+ <VerticalStackLayout
+         BackgroundColor="LightBlue"
+ >
+
+     <Label Text="Urzadzenia domowe" Padding="5" HorizontalOptions="Center" FontSize="Large"/>
+     <Label Text="Autor: 00000000000" Padding="5" HorizontalOptions="Center"/>
+
+     
+     <HorizontalStackLayout>
+
+         <Image Source="pralka.jpg" HeightRequest="150" Margin="20,0,20,20"/>
+         <VerticalStackLayout>
+
+             <Label Text="Pralka"  FontSize="Large"/>
+             <Entry Placeholder="Podaj nr prania 1..12" Keyboard="Numeric" 
+          BackgroundColor="SkyBlue" TextColor="Navy" x:Name="EntLiczby"
+          PlaceholderColor="Navy" VerticalOptions="Center"/>
+             <Button Text="Zatwierdz" BackgroundColor="RoyalBlue" Padding="10" VerticalOptions="Center" 
+                     x:Name="btnZatwierdz" Clicked="btnZatwierdz_Clicked"/>
+             <Label Text="Numer prania: nie podano" x:Name="lblNumerPrania"/>
+
+         </VerticalStackLayout>
+
+
+     </HorizontalStackLayout>
+     
+     <HorizontalStackLayout>
+
+     <Image Source="odkurzacz.jpg" HeightRequest="150" Margin="20,0,20,20"/>
+
+         <VerticalStackLayout>
+
+             <Label Text="Odkurzacz" FontSize="Large"/>
+
+             <Button Text="Włącz" BackgroundColor="RoyalBlue" Padding="10" 
+          VerticalOptions="Center" WidthRequest="100" x:Name="btnWlacz" Clicked="btnWlacz_Clicked"/>
+
+             <Label Text="Odkurzacz wyłączony" x:Name="lblWlaczenie"/>
+             <Label Text="Status: naładowany"/> 
+
+         </VerticalStackLayout>
+    
+     </HorizontalStackLayout>
+
+
+
+ </VerticalStackLayout>
+
+
+
+
+
