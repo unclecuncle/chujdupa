@@ -1,0 +1,14 @@
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\bin\Debug\net8.0\Szyfr Cezara 100%.exe
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\bin\Debug\net8.0\Szyfr Cezara 100%.deps.json
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\bin\Debug\net8.0\Szyfr Cezara 100%.runtimeconfig.json
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\bin\Debug\net8.0\Szyfr Cezara 100%.dll
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\bin\Debug\net8.0\Szyfr Cezara 100%.pdb
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\Szyfr Cezara 100%.GeneratedMSBuildEditorConfig.editorconfig
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\Szyfr Cezara 100%.AssemblyInfoInputs.cache
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\Szyfr Cezara 100%.AssemblyInfo.cs
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\Szyfr Cezara 100%.csproj.CoreCompileInputs.cache
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\Szyfr Cezara 100%.dll
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\refint\Szyfr Cezara 100%.dll
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\Szyfr Cezara 100%.pdb
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\Szyfr Cezara 100%.genruntimeconfig.cache
+E:\2025 2026\Szyfr Cezara 100%\Szyfr Cezara 100%\obj\Debug\net8.0\ref\Szyfr Cezara 100%.dll
